@@ -1,4 +1,4 @@
-const BASE = '/api/crm'
+const BASE = 'http://localhost:3000/api'
 
 export async function getLandings(params = {}) {
   const query = new URLSearchParams(params).toString()
@@ -8,7 +8,7 @@ export async function getLandings(params = {}) {
 }
 
 export async function getLeadsSummary() {
-  const res = await fetch(`${BASE}/landings/summary`)
+  const res = await fetch(`${BASE}/landings`)
   if (!res.ok) throw new Error(`Landing CRM: ${res.status}`)
   return res.json()
 }
