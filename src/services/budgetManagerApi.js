@@ -1,4 +1,4 @@
-const BASE = '/api/budget'
+const BASE = 'http://localhost:8080/api'
 
 export async function getCampaigns(params = {}) {
   const query = new URLSearchParams(params).toString()

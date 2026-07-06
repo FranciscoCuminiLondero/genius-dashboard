@@ -139,3 +139,239 @@ body {
 .badge-draft   { background: #e9ecef; color: #495057; }
 .badge-paused  { background: #fff3cd; color: #664d03; }
 .badge-closed  { background: #f8d7da; color: #842029; }
+
+
+
+/* ===== KPI cards */
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.kpi-card {
+  display: flex;
+  gap: 0.9rem;
+  align-items: flex-start;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1.1rem 1.2rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  border-left: 4px solid transparent;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.kpi-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.kpi-card--campaigns { border-left-color: #6366f1; }
+.kpi-card--budget    { border-left-color: #0ea5e9; }
+.kpi-card--spent      { border-left-color: #f59e0b; }
+.kpi-card--leads      { border-left-color: #10b981; }
+
+.kpi-icon {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f3f4f6;
+  color: #4b5563;
+}
+
+.kpi-card--campaigns .kpi-icon { background: #eef2ff; color: #6366f1; }
+.kpi-card--budget    .kpi-icon { background: #e0f2fe; color: #0ea5e9; }
+.kpi-card--spent      .kpi-icon { background: #fef3c7; color: #f59e0b; }
+.kpi-card--leads      .kpi-icon { background: #d1fae5; color: #10b981; }
+
+.kpi-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.kpi-label {
+  font-size: 0.8rem;
+  color: #6b7280;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.kpi-value {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #111827;
+  margin-top: 0.15rem;
+  line-height: 1.2;
+}
+
+.kpi-subtext {
+  font-size: 0.78rem;
+  color: #6b7280;
+  margin-top: 0.35rem;
+}
+
+.kpi-progress {
+  width: 100%;
+  height: 6px;
+  border-radius: 4px;
+  background: #e5e7eb;
+  margin-top: 0.5rem;
+  overflow: hidden;
+}
+
+.kpi-progress-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.kpi-progress--ok      .kpi-progress-fill { background: #10b981; }
+.kpi-progress--warning .kpi-progress-fill { background: #f59e0b; }
+.kpi-progress--danger  .kpi-progress-fill { background: #ef4444; }
+.kpi-progress--neutral .kpi-progress-fill { background: #9ca3af; }
+
+
+
+/* ===== Toolbar: selector de cliente + descarga de Excel ===== */
+
+.page-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.dashboard-toolbar {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.client-select {
+  padding: 0.5rem 0.8rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: #111827;
+  background: #fff;
+}
+
+.btn-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 0.9rem;
+  border-radius: 8px;
+  background: #0ea5e9;
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.15s ease;
+}
+
+.btn-download:hover {
+  background: #0284c7;
+}
+
+/* ===== KPI cards ===== */
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.kpi-card {
+  display: flex;
+  gap: 0.9rem;
+  align-items: flex-start;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1.1rem 1.2rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  border-left: 4px solid transparent;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.kpi-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.kpi-card--campaigns { border-left-color: #6366f1; }
+.kpi-card--budget    { border-left-color: #0ea5e9; }
+.kpi-card--spent      { border-left-color: #f59e0b; }
+.kpi-card--leads      { border-left-color: #10b981; }
+
+.kpi-icon {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f3f4f6;
+  color: #4b5563;
+}
+
+.kpi-card--campaigns .kpi-icon { background: #eef2ff; color: #6366f1; }
+.kpi-card--budget    .kpi-icon { background: #e0f2fe; color: #0ea5e9; }
+.kpi-card--spent      .kpi-icon { background: #fef3c7; color: #f59e0b; }
+.kpi-card--leads      .kpi-icon { background: #d1fae5; color: #10b981; }
+
+.kpi-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.kpi-label {
+  font-size: 0.8rem;
+  color: #6b7280;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.kpi-value {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #111827;
+  margin-top: 0.15rem;
+  line-height: 1.2;
+}
+
+.kpi-subtext {
+  font-size: 0.78rem;
+  color: #6b7280;
+  margin-top: 0.35rem;
+}
+
+.kpi-progress {
+  width: 100%;
+  height: 6px;
+  border-radius: 4px;
+  background: #e5e7eb;
+  margin-top: 0.5rem;
+  overflow: hidden;
+}
+
+.kpi-progress-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.kpi-progress--ok      .kpi-progress-fill { background: #10b981; }
+.kpi-progress--warning .kpi-progress-fill { background: #f59e0b; }
+.kpi-progress--danger  .kpi-progress-fill { background: #ef4444; }
+.kpi-progress--neutral .kpi-progress-fill { background: #9ca3af; }
